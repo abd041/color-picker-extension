@@ -1,12 +1,18 @@
 {
   "name": "Website Color Picker",
-  "description": "Pick any color from a webpage",
+  "description": "Select an element, then pick its color",
   "version": "1.0",
   "manifest_version": 3,
+
   "action": {
     "default_popup": "popup.html"
   },
-  "permissions": ["scripting", "activeTab"],
+
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+
   "background": {
     "service_worker": "background.js"
   }
