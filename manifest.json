@@ -1,19 +1,14 @@
 {
-  "name": "Website Color Picker",
-  "description": "Select an element, then pick its color",
-  "version": "1.0",
   "manifest_version": 3,
-
+  "name": "Website Color Picker",
+  "version": "1.0.0",
+  "description": "Pick colors from any webpage using pixel-based canvas sampling.",
+  "permissions": ["activeTab", "scripting"],
   "action": {
-    "default_popup": "popup.html"
+    "default_popup": "popup/popup.html",
+    "default_title": "Website Color Picker"
   },
-
-  "permissions": [
-    "activeTab",
-    "scripting"
-  ],
-
   "background": {
-    "service_worker": "background.js"
+    "service_worker": "background/background.js"
   }
 }
